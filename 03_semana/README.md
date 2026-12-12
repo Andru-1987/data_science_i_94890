@@ -1,195 +1,226 @@
-**Módulo 3 · Fundamentos de Python** (Semana 3 · 10 unidades) [Fuente: Guía de lectura / Documento Semana 3]
+# Fundamentos de Python
 
-### Bloque A: Estructuras y Lógica Base en Python
-* **Tipos escalares, colecciones y operadores:** [Fuente: Guía de lectura, p. 49 / Documento Semana 3]
-  * *Definición breve:* Son los bloques constructivos básicos de Python (números, texto, booleanos) y estructuras nativas para agrupar datos (`list` con `[]`, `dict` con `{}`). [Fuente: Módulo 1 - Hoja de Ruta Analítica / Documento Semana 3]
-  * *Para qué sirve:* Permiten representar entidades del mundo real (ej. nombre de un paciente, edad, seguro médico, valores de análisis clínicos) y evaluar condiciones mediante operadores de comparación. [Fuente: Documento Semana 3]
-  * *Relación con el módulo:* Constituyen la base antes de escalar a estructuras tabulares profesionales cuando el volumen crece a miles o millones de filas. [Fuente: Documento Semana 3]
-* **Colecciones a Fondo:** [Fuente: Guía de lectura, p. 54]
-  * *Definición breve:* Profundización en estructuras nativas como diccionarios y listas aplicados a registros de datos. [Fuente: Documento Semana 3 - Temas clave clase en vivo]
-  * *Detalle técnico:* No consta en las fuentes el desarrollo textual de las páginas 54-55.
-* **Control de Flujo (Decisiones y Bucles en Datos):** [Fuente: Guía de lectura, p. 56]
-  * *Definición breve:* Estructuras condicionales (`if`, `elif`, `else`) y ciclos repetitivos aplicados al procesamiento de registros. [Fuente: Documento Semana 3 - Pre-entrega / Clase en vivo]
-  * *Para qué sirve:* Permite ejecutar reglas de negocio condicionales sobre los datos (ej. categorizar clientes o productos) y recorrer colecciones. [Fuente: Documento Semana 3 - Pre-entrega]
-  * *Cómo funciona (lógica aplicada en fuentes):*
-    1. Evalúa una condición booleana sobre un parámetro o fila.
-    2. Si se cumple (`if`), ejecuta la transformación correspondiente.
-    3. Evalúa condiciones alternativas (`elif`) o un caso por defecto (`else`). [Fuente: Documento Semana 3 - Pre-entrega]
+## Objetivos de aprendizaje
 
-### Bloque B: Modularización y Funciones de Transformación
-* **Funciones reutilizables para limpiar y transformar datos:** [Fuente: Guía de lectura, p. 59]
-  * *Definición breve:* Bloques de código encapsulados mediante la palabra clave `def` que reciben parámetros, aplican lógica de control de flujo y retornan un valor transformado. [Fuente: Documento Semana 3 - Pre-entrega]
-  * *Para qué sirve:* Estandariza reglas de limpieza y categorización para aplicarlas de forma consistente sobre columnas completas de un dataset mediante `.apply()`. [Fuente: Documento Semana 3 - Pre-entrega]
-* **Funciones Avanzadas (Expresiones `lambda`):** [Fuente: Guía de lectura, p. 64 / Documento Semana 3]
-  * *Definición breve:* Funciones anónimas ("express") de una sola línea diseñadas para realizar transformaciones matemáticas o de texto atómicas y rápidas. [Fuente: Documento Semana 3 - Pre-entrega]
-  * *Ejemplo mínimo:* Normalizar un texto a minúsculas o redondear una cifra sobre una columna usando `.apply()`. [Fuente: Documento Semana 3 - Pre-entrega]
+Al finalizar el módulo de Fundamentos de Python, serás capaz de:
 
-### Bloque C: Ingesta y Diagnóstico Inicial con Pandas
-* **Ingesta y Radiografía Inicial de Datos con Pandas:** [Fuente: Guía de lectura, p. 67 / Documento Semana 3]
-  * *Definición breve:* Pandas es la librería de código abierto estándar para análisis y manipulación de datos estructurados en tablas (`DataFrame` en 2D y `Series` en 1D), apoyada sobre la velocidad de vectorización de NumPy. [Fuente: Documento Semana 3]
-  * *Para qué sirve:* Permite importar archivos externos (`.csv` o `.xlsx`) y realizar un "chequeo médico" inicial de su salud estructural antes de limpiar o modelar. [Fuente: Documento Semana 3]
-  * *Cómo funciona (pasos de diagnóstico):*
-    1. **Carga:** Importar la librería (`import pandas as pd`) y leer el archivo en un DataFrame (`df`).
-    2. **Inspección visual:** Ejecutar `.head()` para observar las primeras 5 filas.
-    3. **Dimensiones y tipos:** Ejecutar `.shape` (filas, columnas) y `.info()` para auditar tipos de datos (`dtypes`) y detectar columnas numéricas leídas erróneamente como `object` (texto).
-    4. **Resumen estadístico:** Ejecutar `.describe()` para obtener conteo, media, desviación estándar, mínimo, cuartiles (25%, 50%, 75%) y máximo.
-    5. **Auditoría de nulos:** Calcular el porcentaje exacto de valores ausentes (`NA`/`NaN`) por columna. [Fuente: Documento Semana 3 - Pre-entrega / Inspección inicial]
+* Diferenciar y utilizar tipos de datos escalares, colecciones y operadores en Python para representar información estructurada.
+* Implementar algoritmos básicos mediante estructuras de control de flujo condicional y ciclos para resolver reglas de negocio.
+* Diseñar funciones personalizadas formales (`def`) y expresiones anónimas (`lambda`) orientadas a la limpieza y transformación de datos.
+* Cargar, inspeccionar y diagnosticar la calidad estructural y los valores faltantes de un dataset utilizando la librería Pandas.
 
----
-### Clase en Vivo: Sesión de cierre del Módulo 3
-* **Duración:** 120 minutos [Fuente: Documento Semana 3]
-* **Objetivo:** Transformar la teoría de listas, ciclos y funciones en habilidades prácticas construyendo un flujo real de procesamiento de datos y depuración. [Fuente: Documento Semana 3]
-* **Temas clave a cubrir:** [Fuente: Documento Semana 3]
-  1. Sintaxis y Lógica: Refuerzo de operadores y estructuras de decisión.
-  2. Manipulación de Estructuras: Diccionarios y listas aplicados a registros de datos.
-  3. Modularización: Creación de funciones robustas y reutilizables.
-  4. Introducción Práctica a Pandas: Ingesta y exploración veloz de datos.
-* **Preparación previa solicitada:** [Fuente: Documento Semana 3]
-  1. Tener instalado Python 3.x y un editor (VS Code o Jupyter Notebook).
-  2. Repasar la unidad de *Funciones Reutilizables*.
-  3. Traer dudas de las unidades anteriores para el bloque de resolución.
-* **Actividades específicas y horario:** No consta en las fuentes el cronograma minuto a minuto ni la fecha/hora exacta de la sesión en vivo del Módulo 3.
+## Conceptos clave
 
----
+### Tipos escalares, colecciones y operadores
 
-## 3. Resolución Paso a Paso de Ejercicios Prácticos
-
-### Ejercicio Único: Segunda Pre-Entrega (Ingesta, Radiografía y Funciones de Transformación)
-
-* **Enunciado resumido:** Cargar el dataset seleccionado en la Pre-entrega 1 en un notebook, ejecutar su radiografía técnica completa, rankear el porcentaje de nulos por columna y aplicar dos funciones personalizadas (`def` y `lambda`) sobre el DataFrame. [Fuente: Documento Semana 3]
-* **Objetivo:** Validar la integridad estructural de los datos crudos y demostrar dominio de estructuras condicionales y funciones en Python aplicadas a reglas de negocio reales. [Fuente: Documento Semana 3]
-* **Decisiones de diseño:** [Derivado: basado en la estructura obligatoria y ejemplos de Documento Semana 3]
-  * Se utiliza `display()` en lugar de `print()` para renderizar DataFrames en Jupyter/Colab con formato tabular legible, tal como indica el ejemplo oficial de la consigna. [Fuente: Documento Semana 3]
-  * Para el cálculo de nulos se aplica la fórmula explícita `(df.isnull().sum() / len(df)) * 100` encadenada con `.sort_values(ascending=False)` para cumplir el ordenamiento requerido de mayor a menor. [Fuente: Documento Semana 3 + Derivado]
-  * Las funciones personalizadas se diseñan defensivamente contemplando valores nulos (`pd.isna()`) antes de evaluar condiciones numéricas o de texto, evitando errores de ejecución (`TypeError` o `AttributeError`) sobre datos sucios. [Derivado: basado en "Confusión 3: Los datos sucios" del Documento Semana 3]
-
-* **Solución de referencia (Código Python completo para Notebook):** [Derivado: construido a partir de los fragmentos y reglas de Documento Semana 3, usando como referencia el esquema de `ecommerce_customer_data.csv` citado en las fuentes]
+* **Definición:** Los tipos escalares representan valores individuales básicos (cadenas de texto `str`, números enteros `int`, decimales `float` y valores lógicos `bool`), mientras que las colecciones agrupan múltiples elementos (como listas `[]` y diccionarios `{}`). Los operadores permiten realizar cálculos aritméticos, comparaciones y evaluaciones lógicas sobre estos datos.
+* **Por qué importa:** Constituyen los bloques fundamentales para que el entorno de programación distinga la naturaleza de cada variable y pueda operar sobre registros reales sin ambigüedades.
+* **Ejemplo mínimo:**
 
 ```python
-# ==========================================
-# BLOQUE 1: INGESTA DE DATOS Y PRIMER VISTAZO
-# ==========================================
+paciente = "Ana Torres"
+edad = 34
+tiene_seguro = True
+glucosa_actual = 112.5
+glucosa_anterior = 98.0
+
+alerta_glucosa = glucosa_actual > glucosa_anterior
+historial_glucosa = [glucosa_anterior, glucosa_actual]
+registro_paciente = {"nombre": paciente, "edad": edad, "alerta": alerta_glucosa}
+
+```
+
+### Estructuras de control de flujo y ciclos
+
+* **Definición:** Las estructuras condicionales (`if`, `elif`, `else`) bifurcan la ejecución de un programa según el cumplimiento de condiciones lógicas, mientras que los ciclos (`for`, `while`) permiten repetir operaciones sobre secuencias o colecciones de datos.
+* **Por qué importa:** Permiten automatizar reglas de decisión del negocio y recorrer conjuntos de registros para validar, clasificar o depurar información de manera sistemática.
+* **Ejemplo mínimo:**
+
+```python
+def evaluar_riesgo(glucosa):
+    if glucosa >= 126:
+        return "Alto"
+    elif glucosa >= 100:
+        return "Moderado"
+    else:
+        return "Normal"
+
+```
+
+### Funciones personalizadas y expresiones lambda
+
+* **Definición:** Una función formal definida con `def` encapsula un bloque de código reutilizable que recibe parámetros, ejecuta lógica (como condicionales) y devuelve un resultado con `return`. Una expresión `lambda` es una función anónima de una sola línea pensada para operaciones rápidas y concisas.
+* **Por qué importa:** Evitan la repetición de código, modularizan las reglas de transformación de variables y facilitan su aplicación directa sobre columnas completas de un dataset mediante métodos como `.apply()`.
+* **Ejemplo mínimo:**
+
+```python
+# Función formal para categorización
+def categorizar_monto(monto):
+    if monto >= 1000:
+        return "Premium"
+    else:
+        return "Estándar"
+
+# Función express para transformación aritmética
+aplicar_iva = lambda precio: round(precio * 1.21, 2)
+
+```
+
+### Ingesta y radiografía inicial de datos con Pandas
+
+* **Definición:** Pandas es una librería de código abierto diseñada para la manipulación y análisis eficiente de datos tabulares mediante estructuras como los DataFrames. Permite importar archivos externos (`.csv`, `.xlsx`) y obtener un diagnóstico técnico de su estructura, tipos de datos y valores nulos.
+* **Por qué importa:** Cuando se trabaja con miles o millones de filas, las colecciones nativas de Python resultan insuficientes; Pandas ofrece herramientas profesionales para realizar un chequeo inicial de la salud del dataset antes de cualquier análisis o modelado.
+* **Ejemplo mínimo:**
+
+```python
 import pandas as pd
 
-# Cargamos el archivo CSV en un DataFrame llamado 'df' (requisito obligatorio)
-# Nota: Si tu archivo es Excel, reemplaza por pd.read_excel("tu_archivo.xlsx")
-df = pd.read_csv("ecommerce_customer_data.csv")
-
-# Mostramos las primeras 5 filas de forma estilizada para verificar que las columnas
-# y separadores se hayan interpretado correctamente
-display(df.head())
-```
-
-```python
-# ==========================================
-# BLOQUE 2: RADIOGRAFÍA TÉCNICA DEL DATASET
-# ==========================================
-
-# 1. Dimensiones exactas (tupla: filas, columnas)
-print(f"Dimensiones del dataset (filas, columnas): {df.shape}")
-
-# 2. Tipos de datos (dtypes) y conteo de valores no nulos por columna
-# Permite detectar si columnas numéricas fueron leídas como 'object' (texto)
-print("\n--- Información estructural ---")
+df = pd.read_csv("datos_clientes.csv")
+print(df.shape)
 df.info()
+nulos_porcentaje = (df.isnull().mean() * 100).sort_values(ascending=False)
 
-# 3. Resumen estadístico de variables numéricas (media, std, min, cuartiles, max)
-print("\n--- Estadística descriptiva ---")
-display(df.describe())
 ```
 
-*(Celda Markdown requerida a continuación del Bloque 2)* [Fuente: Documento Semana 3]:
-```markdown
-### Hallazgos de la Radiografía Técnica
-1. **Anomalía en valores mínimos:** En la columna `Tenure` (meses de antigüedad), el valor mínimo es `0`, lo cual requiere validar si corresponde a clientes recién registrados en su primer mes o a valores faltantes codificados como cero.
-2. **Dispersión y posibles outliers:** La desviación estándar (`std`) en variables transaccionales supera ampliamente a la mediana (`50%`), indicando asimetría positiva y presencia de valores extremos altos que deberán tratarse en etapas posteriores.
-```
+## Relación entre los conceptos
 
-```python
-# ==========================================
-# BLOQUE 3: DIAGNÓSTICO DE DATOS FALTANTES
-# ==========================================
+Los tipos de datos, operadores y colecciones conforman la base sintáctica necesaria para manipular valores individuales y agrupados. Sobre esa base se construyen las estructuras de control (`if`/`elif`/`else`) y las funciones (`def` y `lambda`), que encapsulan la lógica de negocio. Finalmente, Pandas actúa como el contenedor tabular (`DataFrame`) sobre el cual se ingesta el dataset real del proyecto y se aplican dichas funciones a escala mediante el método `.apply()`.
 
-# Calculamos el porcentaje exacto de nulos usando la regla de 3 explícita vista en clase:
-# (Suma de nulos por columna / Total de filas) * 100
-porcentaje_nulos = (df.isnull().sum() / len(df)) * 100
+## Errores y confusiones frecuentes
 
-# Ordenamos de mayor a menor (ascending=False) y redondeamos a 2 decimales para legibilidad
-ranking_nulos = porcentaje_nulos.sort_values(ascending=False).round(2)
+* **Confundir tipos de datos numéricos con texto:** Cargar columnas numéricas que contienen símbolos o caracteres especiales provoca que Pandas las interprete como texto (`object`), impidiendo operaciones matemáticas posteriores.
+* **Omitir el retorno en funciones `def`:** Escribir un `print()` dentro de una función personalizada en lugar de `return` provoca que, al aplicarla sobre un DataFrame con `.apply()`, la columna resultante quede llena de valores `None`.
+* **No ordenar ni relativizar los datos faltantes:** Revisar únicamente el conteo absoluto de nulos sin calcular su porcentaje respecto al total de filas dificulta dimensionar la gravedad real de la pérdida de información en cada variable.
 
-# Estructuramos como DataFrame de diagnóstico para visualizarlo como tabla
-tabla_diagnostico = pd.DataFrame({
-    "Columna": ranking_nulos.index,
-    "Porcentaje de Nulos (%)": ranking_nulos.values
-})
+## Glosario breve
 
-display(tabla_diagnostico)
-```
-
-```python
-# ==========================================
-# BLOQUE 4: LÓGICA ALGORÍTMICA Y FUNCIONES PERSONALIZADAS
-# ==========================================
-
-# 1. Función Formal (def) con control de flujo condicional (if/elif/else)
-# Regla de negocio: Segmentar la antigüedad del cliente ('Tenure') para estrategias de retención
-def categorizar_antiguedad(meses):
-    # Validamos primero si el dato es nulo para evitar errores de comparación
-    if pd.isna(meses):
-        return "Sin Dato"
-    elif meses <= 6:
-        return "Nuevo (Riesgo Alto)"
-    elif meses <= 24:
-        return "Regular"
-    else:
-        return "Fidelizado"
-
-# Aplicamos la función formal mediante .apply() para crear una nueva columna analítica
-df["Segmento_Antiguedad"] = df["Tenure"].apply(categorizar_antiguedad)
-
-
-# 2. Función Express (lambda) para transformación atómica rápida
-# Regla de negocio: Estandarizar texto a minúsculas y quitar espacios laterales
-# (Ejemplo aplicado sobre una columna categórica de texto, ej. 'PreferredLoginDevice')
-df["Dispositivo_Normalizado"] = df["PreferredLoginDevice"].apply(
-    lambda x: x.strip().lower() if isinstance(x, str) else x
-)
-
-# Verificamos las nuevas columnas generadas
-display(df[["Tenure", "Segmento_Antiguedad", "PreferredLoginDevice", "Dispositivo_Normalizado"]].head())
-```
-
-* **Criterio de aceptación (verificación):** [Fuente: Documento Semana 3]
-  1. Reiniciar el kernel y ejecutar todas las celdas (`Run All`) verificando que no existan errores de sintaxis ni excepciones.
-  2. Confirmar que `df.shape`, `df.info()`, `df.describe()` y la tabla ordenada de porcentaje de nulos imprimen salidas visibles.
-  3. Verificar que existen al menos 2 observaciones analíticas redactadas en Markdown.
-  4. Comprobar que las columnas nuevas creadas con `def` y `lambda` aparecen al final del DataFrame con valores coherentes.
+* **DataFrame:** Estructura de datos tabular bidimensional de Pandas organizada en filas y columnas etiquetadas.
+* **Tipo escalar:** Dato atómico e indivisible en Python, como `int`, `float`, `str` o `bool`.
+* **Función lambda:** Función anónima de una sola expresión utilizada para transformaciones puntuales.
+* **Radiografía técnica:** Inspección estructural inicial de un dataset que abarca dimensiones, tipos de variables, estadísticas descriptivas y presencia de valores nulos.
 
 ---
 
-## 4. Análisis de Casos Límite y Errores Comunes
+# Contenido o Material de Clase
 
-1. **Asumir que Pandas limpia o tipifica automáticamente columnas mixtas ("Datos sucios"):** [Fuente: Documento Semana 3 - Confusión 3]
-   * *Síntoma:* Al intentar operar matemáticamente o aplicar una función `def` con comparaciones numéricas (`>`, `<`) sobre una columna que aparenta ser numérica, Python lanza `TypeError: '<' not supported between instances of 'str' and 'int'`.
-   * *Causa:* Si una columna numérica contiene un solo registro de texto (ej. `"Agotado"` o `"N/A"`), Pandas convierte toda la columna al tipo `object` (texto) al importarla.
-   * *Corrección:* Auditar siempre el `df.info()` en el Bloque 2 antes de programar funciones numéricas y manejar tipos inesperados dentro de la función.
+| Bloque | Tema y dinámica |
+| --- | --- |
+| 1. Apertura y conexión conceptual | Repaso de tipos de datos, colecciones y su transición hacia estructuras tabulares en Ciencia de Datos. |
+| 2. Control de flujo y funciones en Python | Demostración en vivo de estructuras condicionales (`if`/`elif`/`else`), ciclos y diseño de funciones `def` y `lambda`. |
+| 3. Ingesta y diagnóstico con Pandas | Carga de archivos `.csv`, inspección con `.head()`, `.shape`, `.info()`, `.describe()` y cálculo de nulos. |
+| 4. Taller práctico y depuración | Resolución guiada de un flujo de limpieza sobre un dataset realista, identificación y corrección de errores de sintaxis y lógica. |
+| 5. Cierre y repaso de Pre-entrega | Revisión de los 4 bloques obligatorios del entregable semanal y resolución de consultas. |
 
-2. **Fallo de funciones `def` o `lambda` al encontrar valores nulos (`NaN`):** [Derivado: basado en el manejo de `NA`/`NaN` y funciones `.apply()` del Documento Semana 3]
-   * *Síntoma:* La expresión `lambda x: x.lower()` arroja `AttributeError: 'float' object has no attribute 'lower'`.
-   * *Causa:* En Pandas, los valores faltantes (`NaN`) se representan internamente como tipo flotante (`float`), por lo que no poseen métodos de cadena de texto (`str`).
-   * *Corrección:* Incluir una guarda condicional al inicio de la función (`if pd.isna(x): return "Desconocido"`) o verificar el tipo (`if isinstance(x, str)`).
+## Demostraciones paso a paso
 
-3. **Calcular mal el porcentaje de valores nulos:** [Fuente: Documento Semana 5 - Errores comunes a evitar, aplicable directamente al Bloque 3 del Módulo 3]
-   * *Síntoma:* Los porcentajes de nulos por columna superan el `100%` o dan valores desproporcionados.
-   * *Causa:* Dividir `df.isnull().sum()` entre la cantidad de columnas (`df.shape[1]`) en lugar del total de filas (`len(df)` o `df.shape[0]`).
-   * *Corrección:* Utilizar explícitamente `(df.isnull().sum() / len(df)) * 100`.
+### Paso 1: Carga y exploración estructural del dataset
 
-4. **No asignar el resultado de `.apply()` a una columna del DataFrame:** [Derivado: basado en errores de persistencia en Pandas documentados en el material]
-   * *Síntoma:* El código con `.apply()` se ejecuta y muestra una Serie en pantalla, pero al inspeccionar `df.head()` más adelante, la transformación no existe.
-   * *Causa:* `.apply()` retorna una nueva Serie sin modificar el DataFrame original *in-place*.
-   * *Corrección:* Asignar explícitamente el retorno a una columna nueva o existente: `df["nueva_columna"] = df["columna_origen"].apply(mi_funcion)`.
+```python
+import pandas as pd
 
-5. **Entregar enlace de Google Colab sin permisos de lectura o notebook sin salidas ejecutadas:** [Fuente: Documento Semana 3 - Criterios de aceptación]
-   * *Síntoma:* El tutor no puede visualizar el código o las celdas aparecen vacías sin los resultados de `.info()`, `.describe()` o el ranking de nulos.
-   * *Causa:* Permisos restringidos en Google Drive o exportación del `.ipynb` sin haber ejecutado previamente las celdas.
-   * *Corrección:* Configurar el acceso compartido como *"Cualquier persona con el enlace: Lector"* y ejecutar todas las celdas de arriba hacia abajo antes de guardar/compartir.
+# Carga del archivo CSV en un DataFrame
+df = pd.read_csv("ecommerce_customer_data.csv")
+
+# Visualización de las primeras 5 filas
+display(df.head())
+
+# Dimensiones (filas, columnas), tipos de datos y resumen estadístico
+print(f"Dimensiones del dataset: {df.shape}")
+df.info()
+display(df.describe())
+
+```
+
+### Paso 2: Cálculo ordenado del porcentaje de datos faltantes
+
+```python
+# Cálculo del porcentaje de valores nulos por columna ordenado de mayor a menor
+porcentaje_nulos = (df.isnull().sum() / len(df)) * 100
+porcentaje_nulos_ordenado = porcentaje_nulos.sort_values(ascending=False)
+
+print(porcentaje_nulos_ordenado)
+
+```
+
+### Paso 3: Creación y aplicación de funciones personalizadas sobre el DataFrame
+
+```python
+# Función formal con regla de negocio condicional
+def clasificar_ingresos(ingreso):
+    if pd.isnull(ingreso):
+        return "Sin dato"
+    elif ingreso >= 50000:
+        return "Alto"
+    elif ingreso >= 20000:
+        return "Medio"
+    else:
+        return "Bajo"
+
+# Aplicación de la función formal con .apply()
+df["segmento_ingreso"] = df["ingresos_anuales"].apply(clasificar_ingresos)
+
+# Función lambda para transformación rápida sobre otra columna
+df["ingresos_mensuales_est"] = df["ingresos_anuales"].apply(lambda x: round(x / 12, 2) if pd.notnull(x) else 0)
+
+```
+
+## Ejercicios guiados con resolución
+
+### Ejercicio 1: Diagnóstico de salud de un registro clínico
+
+* **Enunciado:** Dado un listado de diccionarios con registros de pacientes (`nombre`, `edad`, `glucosa`), escribe una función que clasifique cada medición de glucosa (`"Normal"` si es menor a 100, `"Precaución"` si está entre 100 y 125, y `"Alerta"` si es 126 o superior) y genere una nueva lista con los resultados.
+* **Resolución:**
+
+```python
+pacientes = [
+    {"nombre": "Lucía", "edad": 29, "glucosa": 92},
+    {"nombre": "Carlos", "edad": 54, "glucosa": 118},
+    {"nombre": "Marta", "edad": 61, "glucosa": 140}
+]
+
+def diagnosticar_glucosa(valor):
+    if valor < 100:
+        return "Normal"
+    elif valor <= 125:
+        return "Precaución"
+    else:
+        return "Alerta"
+
+resultados = []
+for p in pacientes:
+    estado = diagnosticar_glucosa(p["glucosa"])
+    resultados.append({"nombre": p["nombre"], "estado": estado})
+
+print(resultados)
+
+```
+
+### Ejercicio 2: Transformación tabular con Pandas
+
+* **Enunciado:** A partir de un DataFrame `df` con una columna numérica `precio_unitario` y una columna de texto `categoria`, crea una columna `precio_con_descuento` aplicando un 15 % de descuento mediante una función `lambda`, y normaliza el texto de `categoria` a mayúsculas sin espacios laterales.
+* **Resolución:**
+
+```python
+df["precio_con_descuento"] = df["precio_unitario"].apply(lambda x: round(x * 0.85, 2))
+df["categoria_limpia"] = df["categoria"].apply(lambda texto: texto.strip().upper())
+
+```
+
+## Preguntas para la audiencia y puntos de verificación
+
+* ¿Qué diferencia práctica existe entre inspeccionar un dataset con `df.info()` frente a `df.describe()`?
+* Si una columna numérica aparece como tipo `object` en `df.info()`, ¿qué ocurre si intentamos aplicarle una función `lambda` que multiplique sus valores por 2?
+* ¿En qué escenarios conviene definir una función formal con `def` en lugar de utilizar una expresión `lambda`?
+
+## Recursos de apoyo
+
+* Entorno de ejecución: Jupyter Notebook o Google Colab.
+* Dataset de proyecto seleccionado por cada estudiante en la Pre-entrega 1 (formato `.csv` o `.xlsx`).
+* Librería de análisis de datos: Pandas.
+
+---
+
+## Bibliografia
+
+* CoderHouse. *Data Science I: Fundamentos para la Ciencia de Datos · Guía de lectura* (Módulo 3: Fundamentos de Python, Unidad: Tipos escalares, colecciones y operadores en Python; Unidad: Ingesta y Radiografía Inicial de Datos con Pandas; Consigna y Criterios de Aceptación: Segunda Pre-Entrega — Ingesta, Radiografía y Funciones de Transformación).
+* CoderHouse. *Programa del curso Data Science I* (Semana 3 — Módulo 3: Fundamentos de Python; Guión de clase en vivo: Fundamentos de Python: Sesión de Consolidación en Vivo).
